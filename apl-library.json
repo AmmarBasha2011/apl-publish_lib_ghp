@@ -1,20 +1,20 @@
 {
-  "name": "publish_lib_ghp",
-  "package": "publish-lib-ghp",
-  "version": "1.0.0",
-  "title": "مكتبة publish_lib_ghp — مكتبة publish_lib_ghp للغة APL للغة APL",
-  "description": "مكتبة publish_lib_ghp للغة APL. كلمات عربية للغة APL تلف حزمة publish_lib_ghp.",
-  "entry": "publish_lib_ghp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "publish-lib-ghp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "publish_lib_ghp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-publish_lib_ghp"
+ "name": "publish_lib_ghp",
+ "package": "publish-lib-ghp",
+ "version": "1.0.0",
+ "title": "مكتبة publish_lib_ghp للغة APL",
+ "description": "مكتبة publish_lib_ghp للغة APL. كلمات عربية للغة APL تلف حزمة publish_lib_ghp.",
+ "entry": "publish_lib_ghp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "publish-lib-ghp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "publish_lib_ghp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-publish_lib_ghp"
 }
